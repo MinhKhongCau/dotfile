@@ -1,5 +1,5 @@
 return {
-  -- 2. Cấu hình Neo-tree để tự động cập nhật icon và trạng thái khi tạo file mới bằng phím 'a'
+  -- Cấu hình Neo-tree để tự động cập nhật icon và trạng thái khi tạo file mới bằng phím 'a'
   {
     "nvim-neo-tree/neo-tree.nvim",
     opts = {
