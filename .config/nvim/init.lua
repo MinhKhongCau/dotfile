@@ -30,3 +30,9 @@ vim.keymap.set("i", "<A-Up>", "<Esc>:m .-2<CR>==gi", { desc = "Move line up" })
 -- Visual mode (di chuyển cả khối dòng đang bôi đen)
 vim.keymap.set("v", "<A-Down>", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
 vim.keymap.set("v", "<A-Up>", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
+
+----------------------- Delete config ------------------------
+vim.keymap.set("i", "<C-Del>", "<C-o>dw", { desc = "Delete previous word by insert mode" })
+
+----------------------- Reundo config ------------------------
+vim.keymap.set("n", "U", "<C-r>", { desc = "Reundo using Shilf + u" })
